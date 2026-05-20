@@ -46,4 +46,3 @@ This project demonstrates how to interact with Ethereum smart contracts using We
 - MetaMask (Wallet)
 - Hardhat / Truffle (For deployment)
 
-## 📁 Project Structure
